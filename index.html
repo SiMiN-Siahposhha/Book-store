@@ -4,67 +4,225 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>کتاب‌فروشی بوک‌لند</title>
+    <title>بوک‌لند | فروشگاه آنلاین کتاب</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <header>
-        <h1>📚 بوک‌لند</h1>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
 
-        <nav>
-            <a href="#">صفحه اصلی</a>
-            <a href="#">کتاب‌ها</a>
-            <a href="#">درباره ما</a>
-            <a href="#">تماس با ما</a>
-        </nav>
+            <a href="#" class="logo">📚 بوک‌لند</a>
 
-        <button class="login-btn">ورود / ثبت‌نام</button>
+            <nav class="navigation">
+                <a href="#home">صفحه اصلی</a>
+                <a href="#categories">دسته‌بندی‌ها</a>
+                <a href="#books">کتاب‌ها</a>
+                <a href="#about">درباره ما</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-button" id="openCart">
+                    🛒 سبد خرید
+                    <span id="cartCount">0</span>
+                </button>
+            </div>
+
+        </div>
     </header>
 
-    <main>
-        <section class="hero">
-            <h2>دنیای کتاب‌ها در دستان تو!</h2>
-            <p>کتاب مورد علاقه‌ات را پیدا کن و وارد دنیای تازه‌ای شو.</p>
-            <button>مشاهده کتاب‌ها</button>
-        </section>
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
 
-        <section class="books">
-            <h2>پرفروش‌ترین کتاب‌ها</h2>
+            <div class="hero-text">
+                <span class="hero-label">به دنیای کتاب‌ها خوش آمدید</span>
 
-            <div class="book-container">
+                <h1>
+                    هر کتاب،
+                    <span>یک دنیای تازه</span>
+                </h1>
 
-                <div class="book-card">
-                    <img src="https://placehold.co/200x250/e8d5c4/333?text=Book+1" alt="کتاب ملت عشق">
-                    <h3>ملت عشق</h3>
-                    <p>نویسنده: الیف شافاک</p>
-                    <span>۲۵۰,۰۰۰ تومان</span>
-                    <button>خرید کتاب</button>
-                </div>
+                <p>
+                    کتاب مورد علاقه‌ات را پیدا کن و با خواندن،
+                    دنیای جدیدی برای خودت بساز.
+                </p>
 
-                <div class="book-card">
-                    <img src="https://placehold.co/200x250/d5e3d4/333?text=Book+2" alt="کتاب اثر مرکب">
-                    <h3>اثر مرکب</h3>
-                    <p>نویسنده: دارن هاردی</p>
-                    <span>۱۸۰,۰۰۰ تومان</span>
-                    <button>خرید کتاب</button>
-                </div>
-
-                <div class="book-card">
-                    <img src="https://placehold.co/200x250/d8d5e8/333?text=Book+3" alt="کتاب انسان در جستجوی معنا">
-                    <h3>انسان در جستجوی معنا</h3>
-                    <p>نویسنده: ویکتور فرانکل</p>
-                    <span>۲۲۰,۰۰۰ تومان</span>
-                    <button>خرید کتاب</button>
-                </div>
-
+                <a href="#books" class="primary-button">
+                    مشاهده کتاب‌ها
+                </a>
             </div>
-        </section>
-    </main>
 
-    <footer>
-        <p>تمام حقوق این سایت متعلق به بوک‌لند است © ۱۴۰۵</p>
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900"
+                    alt="کتابخانه"
+                >
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories container" id="categories">
+
+        <div class="section-heading">
+            <h2>دسته‌بندی کتاب‌ها</h2>
+            <p>موضوع مورد علاقه‌ات را انتخاب کن.</p>
+        </div>
+
+        <div class="category-list">
+
+            <button class="category-card active" data-category="all">
+                <span>📚</span>
+                همه کتاب‌ها
+            </button>
+
+            <button class="category-card" data-category="novel">
+                <span>📖</span>
+                رمان و داستان
+            </button>
+
+            <button class="category-card" data-category="psychology">
+                <span>🧠</span>
+                روان‌شناسی
+            </button>
+
+            <button class="category-card" data-category="success">
+                <span>🚀</span>
+                موفقیت
+            </button>
+
+            <button class="category-card" data-category="history">
+                <span>🏛️</span>
+                تاریخی
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Books -->
+    <section class="books-section container" id="books">
+
+        <div class="section-heading books-heading">
+            <div>
+                <h2>محبوب‌ترین کتاب‌ها</h2>
+                <p>کتاب‌هایی که ارزش خواندن دارند.</p>
+            </div>
+
+            <select id="sortBooks">
+                <option value="default">مرتب‌سازی پیش‌فرض</option>
+                <option value="low">ارزان‌ترین</option>
+                <option value="high">گران‌ترین</option>
+            </select>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="نام کتاب یا نویسنده را جست‌وجو کن..."
+            >
+            <button id="searchButton">جست‌وجو 🔍</button>
+        </div>
+
+        <div class="book-grid" id="bookGrid">
+
+            <!-- Products are generated by JavaScript -->
+
+        </div>
+
+        <p class="empty-message" id="emptyMessage">
+            کتابی با این مشخصات پیدا نشد!
+        </p>
+
+    </section>
+
+    <!-- Special Offer -->
+    <section class="offer-section">
+        <div class="container offer-content">
+
+            <div>
+                <span class="offer-label">پیشنهاد ویژه بوک‌لند</span>
+                <h2>کتاب‌های مورد علاقه‌ات را با تخفیف بخر!</h2>
+                <p>برای شروع یک ماجراجویی جدید، همین امروز اقدام کن.</p>
+                <a href="#books" class="offer-button">مشاهده پیشنهادها</a>
+            </div>
+
+            <div class="offer-icon">🎁</div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section container" id="about">
+        <h2>چرا بوک‌لند؟</h2>
+
+        <div class="about-grid">
+            <div>
+                <span>🚚</span>
+                <h3>ارسال سریع</h3>
+                <p>دریافت آسان کتاب در محل</p>
+            </div>
+
+            <div>
+                <span>💰</span>
+                <h3>قیمت مناسب</h3>
+                <p>خرید کتاب با قیمت رقابتی</p>
+            </div>
+
+            <div>
+                <span>📚</span>
+                <h3>تنوع کتاب</h3>
+                <p>مجموعه‌ای از کتاب‌های متنوع</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h2>📚 بوک‌لند</h2>
+            <p>کتاب بخوان، رشد کن، متفاوت باش.</p>
+            <p>تمام حقوق این سایت محفوظ است © ۱۴۰۵</p>
+        </div>
     </footer>
+
+    <!-- Shopping Cart -->
+    <div class="cart-overlay" id="cartOverlay">
+
+        <div class="cart-panel">
+
+            <div class="cart-header">
+                <h2>🛒 سبد خرید</h2>
+                <button id="closeCart" class="close-button">✕</button>
+            </div>
+
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">سبد خرید شما خالی است.</p>
+            </div>
+
+            <div class="cart-footer">
+                <div class="total-price">
+                    <span>مجموع خرید:</span>
+                    <strong id="totalPrice">۰ تومان</strong>
+                </div>
+
+                <button class="checkout-button" id="checkoutButton">
+                    ثبت سفارش
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
